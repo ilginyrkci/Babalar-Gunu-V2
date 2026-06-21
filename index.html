@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Süper Kahraman Baba Kartı Oluşturucu</title>
+  <meta name="description"
+    content="Babalar Günü'ne özel süper kahraman kartı oluşturucu. Babanızın adı, mesleği ve hobisine göre özel kart ve görsel üretin." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;600;700;900&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Particle background -->
+  <canvas id="particleBg"></canvas>
+
+  <!-- STEP 1: Form -->
+  <section class="form-section" id="formSection">
+    <div class="form-card">
+      <div class="form-badge">🦸‍♂️</div>
+      <h1 class="form-title">Süper Kahraman Baba</h1>
+      <p class="form-subtitle">Babana özel süper kahraman kartı oluştur!</p>
+
+      <div class="form-group">
+        <label for="nameInput">Babanın Adı</label>
+        <input type="text" id="nameInput" placeholder="Örn: Necmi" autocomplete="off" />
+      </div>
+
+      <div class="form-group">
+        <label for="jobInput">Mesleği</label>
+        <input type="text" id="jobInput" placeholder="Örn: Mühendis" autocomplete="off" />
+      </div>
+
+      <div class="form-group">
+        <label for="hobbyInput">Hobisi</label>
+        <input type="text" id="hobbyInput" placeholder="Örn: Balık tutma" autocomplete="off" />
+      </div>
+
+      <button id="generateBtn" class="btn-generate">
+        <span class="btn-icon">⚡</span> Kartı Oluştur
+      </button>
+    </div>
+  </section>
+
+  <!-- STEP 2: Result -->
+  <section class="result-section hidden" id="resultSection">
+    <div class="result-wrapper">
+      <canvas id="heroCard" width="600" height="900"></canvas>
+      <div class="result-actions">
+        <button id="downloadBtn" class="btn-action btn-download">📥 Kartı İndir</button>
+        <button id="backBtn" class="btn-action btn-back">🔄 Yeni Kart Oluştur</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom Alert Modal -->
+  <div class="modal-overlay hidden" id="alertModal">
+    <div class="modal-box">
+      <div class="modal-icon" id="modalIcon">⚠️</div>
+      <p class="modal-message" id="modalMessage"></p>
+      <button class="modal-btn" id="modalCloseBtn">Tamam</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
